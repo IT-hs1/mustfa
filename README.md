@@ -10,7 +10,7 @@ Product Explorer fetches real product listings from the DummyJSON API and lets u
 
 - **Live REST API Integration**: Loads products from `https://dummyjson.com/products` using the `http` package.
 - **Local Favorites Storage**: Saves and deletes favorite products in a local SQLite database (`sqflite` / `sqflite_common_ffi` on mobile and desktop, with `SharedPreferences` fallback on web).
-- **Two-Tab Navigation**: Switch between the live API catalog (`API Items`) and saved items (`SQLite Saved`) using `BottomNavigationBar`.
+- **Two-Tab Navigation**: Switch between the live API catalog (`Products`) and saved items (`Favorites`) using `BottomNavigationBar`.
 - **State Updates**: Uses `StatefulWidget` and `setState()` to refresh the UI whenever products load or favorites change.
 
 ## Object-Oriented Design

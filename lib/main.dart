@@ -268,8 +268,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title:
-            Text(_tabIndex == 0 ? 'Explore API Products' : 'SQLite Saved Items'),
+        title: Text(_tabIndex == 0 ? 'Explore Products' : 'Favorites'),
         centerTitle: true,
       ),
       body: _isLoading
@@ -314,9 +313,9 @@ class _HomeScreenState extends State<HomeScreen> {
         currentIndex: _tabIndex,
         onTap: (index) => setState(() => _tabIndex = index),
         items: const [
-          BottomNavigationBarItem(icon: Icon(Icons.shop), label: 'API Items'),
+          BottomNavigationBarItem(icon: Icon(Icons.shop), label: 'Products'),
           BottomNavigationBarItem(
-              icon: Icon(Icons.favorite), label: 'SQLite Saved'),
+              icon: Icon(Icons.favorite), label: 'Favorites'),
         ],
       ),
     );
